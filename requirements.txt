@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+asyncua
+pyLSV2
+openpyxl
